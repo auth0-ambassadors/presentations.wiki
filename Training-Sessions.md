@@ -15,7 +15,7 @@
 
 * What NOT to do During A Talk
   * [Recording](http://bit.ly/2lHY2Fi)
-  * Slides: No Slides
+  * [Slides](http://bit.ly/2qcFvGC) Notes NOT Slides
   * Templates: No Template
   * Demo: No Demo
   * Description: Do NOT do these things in your talk!
