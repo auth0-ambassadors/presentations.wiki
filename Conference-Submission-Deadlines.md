@@ -22,6 +22,13 @@ Asia:
 HOW: https://afceatokyo.org/technet/cfp/ 
 DEADLINE: 1/31/2018```
 
+EU:
+*FullStack 2018*
+```WHY: Large conference focusing on Node, JS, and IoT
+HOW: https://skillsmatter.com/conferences/9815-fullstack-2018-the-conference-on-javascript-node-and-internet-of-things#get_involved
+DEADLINE: 2/16/2018
+```
+
 Canada:
 *ForwardJS*
 ```WHY: Large dev conference focusing on JS technologies in Canada
