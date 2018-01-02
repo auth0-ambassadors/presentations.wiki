@@ -1,6 +1,6 @@
 ### Training Sessions
 * Preparing a Talk Session
- * [Recording](http://bit.ly/2i9A3QQ)
+  * [Recording](http://bit.ly/2i9A3QQ)
 * * [Slides](http://bit.ly/2w6DopH)
 * * Templates: No Template
 * * Demo: No Demo
