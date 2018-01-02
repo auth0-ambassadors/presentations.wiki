@@ -8,3 +8,4 @@
 * [PaperCall.io](https://www.papercall.io/)
 * [Mozilla Tech CFPs (@mozTechCFPs) | Twitter](https://twitter.com/mozTechCFPs)
 * [List of Call For Papers for IT](https://github.com/softwaremill/it-cfp-list)
+* [dotConferences Call For Papers](http://bit.ly/2Cs2ymt)
