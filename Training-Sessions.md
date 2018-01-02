@@ -33,3 +33,10 @@
   * [Templates](http://bit.ly/2DRQhUU)
   * [Demo]() No Demo
   * Description: No Description
+
+* Frontend Is The New Backend
+  * [Recording](http://bit.ly/2CFsgBa)
+  * [Slides]() No Slides
+  * [Templates]() No Templates
+  * [Demo]() No Demo
+  * Description: Building/Deploy Serverless Apps And Add Dynamic Functionality To Static Websites
