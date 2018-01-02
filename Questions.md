@@ -1,4 +1,4 @@
-### FAQ
+### Questions
 1. As a host I need to judge about topics submitted to me. What are the criteria?
 - This really depends on the type of audience you are expecting. I know the Elixir community is pretty small globally right now, so it may be better to focus on elementary and intro topics to get people excited about Elixir and learn more about it. Like Gonto was saying in the meeting yesterday talks should be intriguing and not necessarily try to be a lecture, but rather fun and inspiring so that it makes people take action. This can be hard for intro based content since the basics have to be explained, but there are ways to make it fun. :)
 
