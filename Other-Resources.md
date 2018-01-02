@@ -1,5 +1,6 @@
 ### Other Resources:
   * [Writing Guidelines](http://bit.ly/2CtaeFf)
+  * [Submit Presentation Slides Here.](http://bit.ly/2CHkyWQ)
   * [Google Form To Submit Contributions](http://bit.ly/2DRueO6)
   * [Google Form To Submit Other Resources](http://bit.ly/2fnFkn8)
   * [Ambassador Biography Form](https://goo.gl/forms/7mKkHvb8HGOd6ot52)
