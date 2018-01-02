@@ -10,3 +10,4 @@
   * [Speaking.io Writing the CFP](http://speaking.io/plan/writing-a-cfp/)
   * [JWT Awesome List](http://bit.ly/2CrDJXX) Courtesy of @iamchathu
   * [Conferences For Introverts Part 8](http://bit.ly/2CtsWwi)
+  * [From writing code in Ink & a Diary to organising the biggest Laravel meetup](http://bit.ly/2Cd5Zcz)
