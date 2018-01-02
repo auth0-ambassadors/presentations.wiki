@@ -14,6 +14,11 @@ HOW: http://scaleconf.org/speakers/2018
 DEADLINE:  1/15/2018
 ```
 
+```
+Git Merge 2018 Call for Proposals
+Barcelona
+http://bit.ly/2yfIc9f
+```
 
 
 Asia:
