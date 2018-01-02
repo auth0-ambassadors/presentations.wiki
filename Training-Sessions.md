@@ -26,3 +26,10 @@
   * Templates: No Template
   * [Demo](http://bit.ly/2weFowB)
   * Description: In this meeting we covered what JSON Web Tokens (JWTs) are and how they work as well as the Auth0 Identity platform. All major features of the platform were showcased including different ways to log in, extensibility through rules, enhanced security features like MFA and Breached Password detection and more. If you are not very familiar with the Auth0 product this is a great introduction to the various features the product offers.
+
+* Preparing a CFP / Applying to a meetup
+  * [Recording]() No Recording
+  * [Slides](http://bit.ly/2A8bLdL)
+  * [Templates](http://bit.ly/2DRQhUU)
+  * [Demo]() No Demo
+  * Description: No Description
