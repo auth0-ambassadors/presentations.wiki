@@ -13,6 +13,13 @@
   * Demo: No Demo
   * Description: The focus of this session was to cover the aspects of writing a good Call for Papers that will catch the attention of conference organizers. Gonto shared tips and tricks on how to make your CFP stand out from the rest including making it fun and intriguing and selecting an eye-catching title.
 
+* What NOT to do During A Talk
+  * [Recording](http://bit.ly/2lHY2Fi)
+  * Slides: No Slides
+  * Templates: No Template
+  * Demo: No Demo
+  * Description: Do NOT do these things in your talk!
+
 * Preparing a Talk Session
   * [Recording](http://bit.ly/2i9A3QQ)
   * [Slides](http://bit.ly/2w6DopH)
